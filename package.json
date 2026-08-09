@@ -1,0 +1,23 @@
+{
+  "name": "@synquery/content-hasher",
+  "version": "1.0.0",
+  "description": "フォルダを ZIP 化（zipper）してハッシュステータスを生成（hasher）する CLI ツール群",
+  "type": "module",
+  "bin": {
+    "zipper": "./zipper.js",
+    "hasher": "./hasher.js"
+  },
+  "scripts": {
+    "start": "node hasher.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@noble/hashes": "^2.2.0",
+    "archiver": "^7.0.1",
+    "jszip": "^3.10.1",
+    "pako": "^2.2.0",
+    "tar": "^7.5.16"
+  }
+}
